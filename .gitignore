@@ -1,0 +1,10 @@
+# STM32CubeIDE generated output
+/Debug/
+/Release/
+
+# Temporary assets
+/tmp/
+
+# Generated IDE index
+/.settings/language.settings.xml
+
